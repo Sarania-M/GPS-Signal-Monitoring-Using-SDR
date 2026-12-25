@@ -16,6 +16,7 @@ A GPS L1 C/A signal simulation and monitoring project using GPS-SDR-SIM and GNSS
 - Python
 - NumPy, SciPy and Matplotlib
 - Ubuntu (WSL2)
+- GNSS-SDR: Installed and configured
 
 ## Project Status
 Initial setup completed. GPS navigation data downloaded. Signal simulation and analysis are in progress./n
