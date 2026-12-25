@@ -18,7 +18,25 @@ A GPS L1 C/A signal simulation and monitoring project using GPS-SDR-SIM and GNSS
 - Ubuntu (WSL2)
 
 ## Project Status
-Initial setup completed. GPS navigation data downloaded. Signal simulation and analysis are in progress.
+Initial setup completed. GPS navigation data downloaded. Signal simulation and analysis are in progress. 
+Downloaded GPS broadcast navigation data: brdc3510.26n (17 December 2026).
+GPS-SDR-SIM source code downloaded and successfully compiled using GCC on Ubuntu (WSL2).
+GPS-SDR-SIM compiled using GCC. GPS broadcast navigation data prepared for the first stationary receiver simulation.
+
+## Software Setup
+
+**GPS-SDR-SIM**
+- Repository: https://github.com/osqzss/gps-sdr-sim
+- Language: C
+- Environment: Ubuntu (WSL2)
+- Compiler: GCC
+
+**Compilation:**
+```bash
+gcc gpssim.c -lm -O3 -o gps-sdr-sim
+```
+
+**Status:** Successfully compiled / In progress.
 
 ## Results
 Plots and experimental results will be added as the project develops.
