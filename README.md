@@ -1,43 +1,47 @@
 # GPS Signal Monitoring Using SDR
 
-## Overview
-A GPS L1 C/A signal simulation and monitoring project using GPS-SDR-SIM and GNSS-SDR.
+## Project Overview
 
-## Objectives
-- Generate simulated GPS signals.
-- Analyse signal amplitude and frequency characteristics.
-- Perform FFT and spectrogram analysis.
-- Study GPS satellite acquisition and tracking.
-- Estimate and monitor C/N₀ over time.
+This project focuses on the software-based simulation, reception and monitoring of GPS L1 C/A signals using Software Defined Radio (SDR) tools.
 
-## Tools
-- GPS-SDR-SIM
-- GNSS-SDR
-- Python
-- NumPy, SciPy and Matplotlib
-- Ubuntu (WSL2)
-- GNSS-SDR: Installed and configured
+GPS signals are simulated using GPS-SDR-SIM, processed using GNSS-SDR, and analysed in MATLAB.
 
-## Project Status
-Initial setup completed. GPS navigation data downloaded. Signal simulation and analysis are in progress./n
-Downloaded GPS broadcast navigation data: brdc3510.26n (17 December 2026)./n
-GPS-SDR-SIM source code downloaded and successfully compiled using GCC on Ubuntu (WSL2)./n
-Generated the first five-second stationary GPS L1 C/A simulation using GPS-SDR-SIM and broadcast ephemeris data.
+## Tools Used
 
-## Software Setup
+- GPS-SDR-SIM – GPS signal simulation
+- GNSS-SDR v0.0.22 – Signal acquisition and tracking
+- MATLAB – Signal processing and visualisation
+- Ubuntu (WSL2) – Simulation and receiver environment
 
-**GPS-SDR-SIM**
-- Repository: https://github.com/osqzss/gps-sdr-sim
-- Language: C
-- Environment: Ubuntu (WSL2)
-- Compiler: GCC
+## Project Workflow
 
-**Compilation:**
-```bash
-gcc gpssim.c -lm -O3 -o gps-sdr-sim
-```
+1. Generate simulated GPS L1 C/A signals using GPS-SDR-SIM.
+2. Process the generated I/Q samples using GNSS-SDR.
+3. Acquire and track available GPS satellites.
+4. Export tracking results.
+5. Analyse the tracking data and simulated I/Q samples using MATLAB.
 
-**Status:** Successfully compiled / In progress.
+## Signal Analysis
 
-## Results
-Plots and experimental results will be added as the project develops.
+The following parameters and visualisations have been obtained:
+
+- C/N₀ versus time for eight tracked GPS satellites.
+- Doppler frequency versus time for eight tracked GPS satellites.
+- Prompt correlator magnitude versus time for eight tracked GPS satellites.
+- GPS signal frequency spectrum using FFT.
+- GPS signal spectrogram.
+
+## Repository Structure
+
+- `code/` – GNSS-SDR configuration.
+- `outputs/` – Generated plots and analysis results.
+
+## Current Progress
+
+Successfully simulated GPS L1 C/A signals, processed them using GNSS-SDR, and generated signal-monitoring visualisations using MATLAB.
+
+## Future Scope
+
+- Further analysis of GPS signal characteristics.
+- Investigation of GPS frequency-band monitoring.
+- Extension towards multi-band GPS and NavIC signal monitoring and switching.
